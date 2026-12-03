@@ -1,7 +1,7 @@
 COMPOSE_FILE := docker-compose.api.yml
 COMPOSE := docker compose -f $(COMPOSE_FILE)
-NETWORK := caxiauto-net
-NGINX_DIR := /home/lantonio/nginx
+NETWORK := vps
+NGINX_DIR := /home/kuzuela/nginx
 BLUE := caxinda-api-blue
 GREEN := caxinda-api-green
 

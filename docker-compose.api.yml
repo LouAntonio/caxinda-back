@@ -33,7 +33,7 @@ services:
     volumes:
       - caxinda-logs:/app/logs
     networks:
-      - caxiauto-net
+      - vps
 
   api-green:
     container_name: caxinda-api-green
@@ -67,7 +67,7 @@ services:
     volumes:
       - caxinda-logs:/app/logs
     networks:
-      - caxiauto-net
+      - vps
 
   redis:
     container_name: caxinda-redis
@@ -79,12 +79,12 @@ services:
     expose:
       - "6379"
     networks:
-      - caxiauto-net
+      - vps
 
 networks:
-  caxiauto-net:
+  vps:
     external: true
-    name: caxiauto-net
+    name: vps
 
 volumes:
   redis-data:
